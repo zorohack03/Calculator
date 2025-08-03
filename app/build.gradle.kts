@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace = "com.example.calculator"
+    namespace = "com.nullborn.calculator"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.calculator"
-        minSdk = 33
+        applicationId = "com.nullborn.calculator"
+        minSdk = 31
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
